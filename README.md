@@ -41,5 +41,11 @@ I work on phase-field modeling of fracture and fatigue, multiaxial fatigue life 
 
 ## Submitted
 
+- Peng Zhang and Keke Tang. An accelerated deep energy method for phase-field fatigue crack growth: From elasticity to cyclic elastoplasticity. Submitted to *Computer Methods in Applied Mechanics and Engineering*. [Code](https://github.com/FCMzp05/gkan-dem-fatigue)
+- Peng Zhang and Keke Tang. Kinematic constraints of neural trial spaces in the deep energy method: Implications for crystal plasticity phase-field fracture. Submitted to the *Journal of the Mechanics and Physics of Solids*.
+- Peng Zhang, Yongran Zhang, Pengfei Cui, and Keke Tang. A history-stabilized incremental deep energy method for phase-field fracture. Submitted to *Theoretical and Applied Fracture Mechanics*. [Code](https://github.com/FCMzp05/gkan-dem-history)
 - Peng Zhang, Pengfei Cui, and Keke Tang. A damage-adaptive mesh deep energy method for anisotropic phase-field fracture. Submitted to the *International Journal for Numerical Methods in Engineering*. [Code](https://github.com/FCMzp05/chebykan-dem-adaptive)
+- Peng Zhang, R. Zhang, and Keke Tang. Crack-aware operator learning with kinematic coordinates for mixed-mode hydrogen-assisted phase-field fracture. Submitted to *Applied Mathematical Modelling*. [Code](https://github.com/FCMzp05/ca-deeponet-solver)
 - Peng Zhang, Pengfei Cui, T. Dai, and Keke Tang. A phase-field fatigue model with order-dependent crack-tip displacement steering for crack paths under non-proportional mixed-mode loading. Submitted to the *International Journal of Fatigue*. [Code](https://github.com/FCMzp05/NonPropFatigue-PF)
+- Peng Zhang and Keke Tang. A load-order-dependent phase-field model for fatigue crack paths in thin plates under non-proportional loading. Submitted to *Thin-Walled Structures*. [Code](https://github.com/FCMzp05/nonprop-pff)
+- Peng Zhang and Keke Tang. Time-consistent cycle-accelerated phase-field modelling of hydrogen-assisted fatigue. Submitted to the *International Journal of Hydrogen Energy*. [Code](https://github.com/FCMzp05/Hfatigue-GPU)
